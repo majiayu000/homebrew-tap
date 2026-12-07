@@ -4,28 +4,28 @@
 class Remem < Formula
   desc "Persistent memory for Claude Code and Codex"
   homepage "https://github.com/majiayu000/remem"
-  version "0.7.17"
+  version "0.7.18"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/majiayu000/remem/releases/download/v0.7.17/remem-darwin-x64.tar.gz"
-      sha256 "23333dfecf06e37696626addc78910816999e2167ddaeee42f41f6836e18b81d"
+      url "https://github.com/majiayu000/remem/releases/download/v0.7.18/remem-darwin-x64.tar.gz"
+      sha256 "7a270c1a734a134c838a1beafd096f35435ac5c165c931a62035b9112c828b56"
     end
     on_arm do
-      url "https://github.com/majiayu000/remem/releases/download/v0.7.17/remem-darwin-arm64.tar.gz"
-      sha256 "8ed1d843be40747ea1f51b663283b2f43a06e9c3df367168cd5bc51a009beb42"
+      url "https://github.com/majiayu000/remem/releases/download/v0.7.18/remem-darwin-arm64.tar.gz"
+      sha256 "9c91a29a527dd280dfc1a5bd613e6bb806ddc2084c4342714ec5e137d38cab9b"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/majiayu000/remem/releases/download/v0.7.17/remem-linux-x64.tar.gz"
-      sha256 "45b62693a502276e0229e3d4470b42cf51196adeea293ae1ab5571f2ae774733"
+      url "https://github.com/majiayu000/remem/releases/download/v0.7.18/remem-linux-x64.tar.gz"
+      sha256 "6a77776bc9da6d95157c0e9f7e882046d50cce4ccf645c4a230de450ee1c5b19"
     end
     on_arm do
-      url "https://github.com/majiayu000/remem/releases/download/v0.7.17/remem-linux-arm64.tar.gz"
-      sha256 "60bac16d631346dd4bdb9bd93135672d896fcb6a5df53b918bc7f2837e813db5"
+      url "https://github.com/majiayu000/remem/releases/download/v0.7.18/remem-linux-arm64.tar.gz"
+      sha256 "0c967b40aafe3ded62b31564616f0c1d63f2a25815efa9132a9e9839a741336f"
     end
   end
 
@@ -57,6 +57,6 @@ class Remem < Formula
   end
 
   test do
-    assert_match "remem 0.7.17", shell_output("#{bin}/remem --version")
+    assert_match "remem 0.7.18", shell_output("#{bin}/remem --version")
   end
 end
