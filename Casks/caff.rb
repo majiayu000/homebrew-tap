@@ -6,6 +6,7 @@ cask "caff" do
   name "Caff"
   desc "Menu bar app that keeps the machine awake during long-running agent tasks"
   homepage "https://github.com/majiayu000/caff"
+  deprecate! date: "2026-12-14", because: :repo_archived
 
   depends_on arch: :arm64
   depends_on macos: :ventura

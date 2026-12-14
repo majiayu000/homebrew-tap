@@ -4,6 +4,7 @@
 class Clonewatch < Formula
   desc "Find non-fork GitHub copies of a repository that add malware archives"
   homepage "https://github.com/majiayu000/clonewatch"
+  deprecate! date: "2026-12-14", because: :repo_archived
   version "0.1.0"
   license "MIT"
 

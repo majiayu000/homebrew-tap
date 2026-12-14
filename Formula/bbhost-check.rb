@@ -4,6 +4,7 @@
 class BbhostCheck < Formula
   desc "Find Bitbucket SSH remotes and configs that need migrating"
   homepage "https://github.com/majiayu000/bbhost-check"
+  deprecate! date: "2026-12-14", because: :repo_archived
   version "0.1.2"
   license "MIT"
 

@@ -7,6 +7,7 @@
 class Rclean < Formula
   desc "Find and safely clean rebuildable developer artifacts"
   homepage "https://github.com/majiayu000/rclean"
+  deprecate! date: "2026-12-14", because: :repo_archived
   version "0.2.0"
   license "MIT"
 
