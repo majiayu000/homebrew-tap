@@ -4,6 +4,7 @@
 class Trustsweep < Formula
   desc "Find bundled CA stores that still trust revoked certificate authorities"
   homepage "https://github.com/majiayu000/trustsweep"
+  deprecate! date: "2026-12-14", because: :repo_archived
   version "0.2.1"
   license "MIT"
 

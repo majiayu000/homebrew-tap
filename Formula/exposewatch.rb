@@ -4,6 +4,7 @@
 class Exposewatch < Formula
   desc "Find exposed Docker containers running actively exploited versions"
   homepage "https://github.com/majiayu000/exposewatch"
+  deprecate! date: "2026-12-14", because: :repo_archived
   version "0.1.0"
   license "MIT"
 

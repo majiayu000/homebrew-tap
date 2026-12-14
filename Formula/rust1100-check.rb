@@ -4,6 +4,7 @@
 class Rust1100Check < Formula
   desc "Find CI configs and scripts that misread Rust 1.100 as Rust 1.1"
   homepage "https://github.com/majiayu000/rust1100-check"
+  deprecate! date: "2026-12-14", because: :repo_archived
   version "0.2.0"
   license "MIT"
 
