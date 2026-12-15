@@ -51,7 +51,7 @@ brew install --cask majiayu000/tap/fibo
 | Cask | Installs | Documentation | Platforms in this tap |
 | --- | --- | --- | --- |
 | [`quotabar`](Casks/quotabar.rb) | `QuotaBar.app` | [AI quota menu bar app](https://github.com/majiayu000/quotabar#readme) | macOS, Intel and Apple Silicon (signed, notarized DMG) |
-| [`fibo`](Casks/fibo.rb) | `Fibo.app` | [Workbench for coding agents](https://fibo.page) | macOS 14+, Apple Silicon (signed, notarized DMG) |
+| [`fibo`](Casks/fibo.rb) | `Fibo.app` | [Workbench for coding agents](https://fibo.page) | macOS 14+, Intel and Apple Silicon (signed, notarized DMG) |
 
 After installing remem, follow its upstream integration instructions or run `brew info remem`
 for the tap's configuration steps. Installing the binary alone does not configure agent hooks.
