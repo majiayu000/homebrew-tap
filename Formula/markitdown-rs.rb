@@ -4,24 +4,24 @@
 class MarkitdownRs < Formula
   desc "Convert PDF, Office, HTML and EPUB files to Markdown for LLMs"
   homepage "https://github.com/majiayu000/markitdown-rs"
-  version "0.2.2"
+  version "0.2.3"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/majiayu000/markitdown-rs/releases/download/v0.2.2/markitdown-v0.2.2-x86_64-apple-darwin.tar.gz"
-      sha256 "322b7c020cf829fee99cf58d9f88d7d2a1c29325061232dcb130637e2cf9d19a"
+      url "https://github.com/majiayu000/markitdown-rs/releases/download/v0.2.3/markitdown-v0.2.3-x86_64-apple-darwin.tar.gz"
+      sha256 "b66fccc4f1eabdee8dda9294481fda43cebe5a99748f1a3848429b18a1140ba6"
     end
     on_arm do
-      url "https://github.com/majiayu000/markitdown-rs/releases/download/v0.2.2/markitdown-v0.2.2-aarch64-apple-darwin.tar.gz"
-      sha256 "5dec575af8090032bbb4ebe63603df8a2ca8588995a0c597c869c32b5f3e07ed"
+      url "https://github.com/majiayu000/markitdown-rs/releases/download/v0.2.3/markitdown-v0.2.3-aarch64-apple-darwin.tar.gz"
+      sha256 "9118fcb3b807f50db963d9cd608e05f0198e0e3a735e61f749d4fa8170fe6480"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/majiayu000/markitdown-rs/releases/download/v0.2.2/markitdown-v0.2.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "47dca47b3554e98a843c2fa23b7b0255d3d6cc3aca36575f780029898c5e7ba9"
+      url "https://github.com/majiayu000/markitdown-rs/releases/download/v0.2.3/markitdown-v0.2.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fde75b36b02b627903594b26af1cd7282fd79493a23b79abed2026f5428bfc87"
     end
   end
 
@@ -30,6 +30,6 @@ class MarkitdownRs < Formula
   end
 
   test do
-    assert_match "markitdown 0.2.2", shell_output("#{bin}/markitdown --version")
+    assert_match "markitdown 0.2.3", shell_output("#{bin}/markitdown --version")
   end
 end
