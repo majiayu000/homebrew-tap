@@ -7,7 +7,7 @@ Homebrew formulae and casks for [remem](https://github.com/majiayu000/remem),
 [markitdown-rs](https://github.com/majiayu000/markitdown-rs), [receipt](https://github.com/majiayu000/receipt),
 [trustsweep](https://github.com/majiayu000/trustsweep), [rust1100-check](https://github.com/majiayu000/rust1100-check),
 [bbhost-check](https://github.com/majiayu000/bbhost-check), [clonewatch](https://github.com/majiayu000/clonewatch),
-[exposewatch](https://github.com/majiayu000/exposewatch), and the [QuotaBar](https://github.com/majiayu000/quotabar)
+[exposewatch](https://github.com/majiayu000/exposewatch), [vibeguard](https://github.com/majiayu000/vibeguard), and the [QuotaBar](https://github.com/majiayu000/quotabar)
 and [Fibo](https://fibo.page) macOS apps.
 This repository distributes packages; application source and usage documentation live upstream.
 
@@ -22,6 +22,7 @@ brew install remem
 # Or: brew install ccstats
 # Or: brew install rust-litellm-gateway
 # Or: brew install atlascloud-cli
+# Or: brew install vibeguard
 # Or: brew install markitdown-rs   (likewise receipt, trustsweep, rust1100-check,
 #     bbhost-check, clonewatch, exposewatch)
 ```
@@ -40,6 +41,7 @@ brew install remem
 | [`bbhost-check`](Formula/bbhost-check.rb) | `bbhost-check` | [Bitbucket SSH migration check](https://github.com/majiayu000/bbhost-check#readme) | macOS Intel and Apple Silicon, Linux x86_64 |
 | [`clonewatch`](Formula/clonewatch.rb) | `clonewatch` | [Impersonating repo finder](https://github.com/majiayu000/clonewatch#readme) | macOS Intel and Apple Silicon, Linux x86_64 |
 | [`exposewatch`](Formula/exposewatch.rb) | `exposewatch` | [Exposed container check](https://github.com/majiayu000/exposewatch#readme) | macOS Intel and Apple Silicon, Linux x86_64 |
+| [`vibeguard`](Formula/vibeguard.rb) | `vibeguard-runtime` | [Coding-agent hooks](https://github.com/majiayu000/vibeguard#readme) | macOS and Linux, Intel and ARM64 |
 
 QuotaBar and Fibo are macOS apps distributed as casks:
 
@@ -55,6 +57,8 @@ brew install --cask majiayu000/tap/fibo
 
 After installing remem, follow its upstream integration instructions or run `brew info remem`
 for the tap's configuration steps. Installing the binary alone does not configure agent hooks.
+Likewise, after installing vibeguard run `vibeguard-runtime install claude --dry-run` (or `codex`,
+`grok`), then without `--dry-run`; `brew info vibeguard` repeats these steps.
 
 The `atlascloud-cli` formula in this tap distributes the pinned v0.1.0 archives mirrored in
 this repository. For the separately maintained AtlasCloud CLI distribution, see
