@@ -1,9 +1,9 @@
 cask "fibo" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.9"
-  sha256 arm:   "f183e634fd5e67a0da58bfa725dca057dae5a3cbd35d8e2bed9c4cf19b797848",
-         intel: "05ace794a8a81dd096ebbef18f3b551c597bb73dbe5268181c6ebed3be48f71c"
+  version "0.1.10"
+  sha256 arm:   "76520faca1e93d183cf96afea5ed7e3cfff346e8229b32ac6c5d49f14a7ad13b",
+         intel: "e8b619850757aa9f7ea060c2d14174c8830933c3254cf1fe7202ad1719ae343e"
 
   url "https://github.com/majiayu000/fibo/releases/download/v#{version}/Fibo-#{version}-#{arch}.dmg"
   name "Fibo"
