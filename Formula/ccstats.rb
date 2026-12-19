@@ -1,8 +1,8 @@
 class Ccstats < Formula
   desc "Fast Claude Code and OpenAI Codex usage statistics CLI"
   homepage "https://github.com/majiayu000/ccstats"
-  url "https://static.crates.io/crates/ccstats/ccstats-0.12.0.crate"
-  sha256 "8e4c8bb62aa16b6c519b16eb123e521f0e625d59f58002591d355f99a16921c4"
+  url "https://static.crates.io/crates/ccstats/ccstats-0.13.0.crate"
+  sha256 "38ab2ee237149d1265aee70d967c1098c3aca5f9e9e4e41a8df0235461ca8ab2"
   license "MIT"
 
   depends_on "rust" => :build
